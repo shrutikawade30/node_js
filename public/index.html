@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AVCOE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="top">info@avcoe.org</div>
+
+<nav>
+  <div class="logo">
+    <img src="https://www.avcoe.org/images/logo.png">
+    <span>AVCOE Sangamner</span>
+  </div>
+
+  <div class="menu" onclick="toggleMenu()">☰</div>
+
+  <ul id="nav">
+    <li><a href="#">About</a></li>
+    <li><a href="#">Departments</a></li>
+    <li><a href="#" class="btn">Apply</a></li>
+  </ul>
+</nav>
+
+<header>
+  <img src="image.png">
+
+</header>
+
+<section class="stats">
+  <div><h2>500+</h2><p>Offers</p></div>
+  <div><h2>3500+</h2><p>Alumni</p></div>
+</section>
+
+<section class="about">
+  <h2>Why Choose AVCOE?</h2>
+  <p>
+    AVCOE provides quality education, modern labs and excellent placements.
+  </p>
+</section>
+
+<section class="dept">
+  <div class="card">
+    <h3>Computer</h3>
+    <p>AI, ML & Cyber Security</p>
+  </div>
+
+  <div class="card">
+    <h3>IT</h3>
+    <p>Web & Software Development</p>
+  </div>
+
+  <div class="card">
+    <h3>Mechanical</h3>
+    <p>Robotics & Automation</p>
+  </div>
+</section>
+
+<section class="gallery">
+  <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80">
+
+  <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80">
+</section>
+
+<section class="contact">
+  <h2>Quick Inquiry</h2>
+
+  <form>
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button>Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© Blah Blah</p>
+</footer>
+
+<script>
+function toggleMenu(){
+  document.getElementById("nav").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
